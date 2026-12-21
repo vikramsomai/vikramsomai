@@ -14,7 +14,7 @@
 
 - 💼 Full Stack Developer with **3 years of experience** building production web and mobile apps
 - 🏢 At **Deskcode Solution**, I build Node.js and .NET backends, React and Vue.js frontends, Angular micro-frontends, microservices and Ionic mobile apps
-- 📱 I run **Stellorin Studio**, my own Android developer account with **5 apps and games live on Google Play**
+- 📱 I run **Stellorin Studio**, my own Android developer account with **7 apps and games live on Google Play**
 - 🧑‍🏫 Subject Matter Expert at **TutorBin** since 2024, solving web development and Python problems
 - 🎓 MCA (CGPA 8.2) from MKBU · BCA (CGPA 8.4) from VNSGU
 - 🤝 Open to **full stack roles** and **freelance projects**
@@ -63,6 +63,23 @@ Also: NgRx · RxJS · Redux Toolkit · TanStack Query · Ionic · Microservices 
 | [**Animex: Anime Wallpaper 4K HD**](https://play.google.com/store/apps/details?id=com.somai.animeandgamingfreewallpaper) | 4K anime wallpapers with a personalized feed ⭐ 4.4 |
 | [**2 Player Games Offline: 160+**](https://play.google.com/store/apps/details?id=com.stellorin.two_player_games) | 160+ offline two-player games |
 | [**Word Search: Puzzle Game**](https://play.google.com/store/apps/details?id=com.stellorin.wordsearch.puzzle) | Offline word puzzle with 100+ stages |
+
+---
+
+### 🌐 Live Web Products
+
+| Product | What it is | Tech |
+|---|---|---|
+| [**PixoraWave**](https://pixorawave.com) | Browser-based image resizer and KB compressor, 100% private | Next.js, React, TypeScript, Tailwind |
+| [**JSON Flow AI**](https://www.jsonflowai.com) | AI-powered JSON editor with code, table and graph views | React, TypeScript, Gemini AI |
+| [**Healthcare Dashboard**](https://healthcare-dashboard-rust.vercel.app) | Patient health and appointment scheduling dashboard | React |
+| **Satoshi Blast Admin** | Rewards and payout admin panel for my match-3 game | Next.js, TypeScript, Vercel |
+
+### 💼 Hire Me
+
+I take freelance projects: web apps, mobile apps, APIs and AI integrations.
+
+[Upwork](https://www.upwork.com/freelancers/~0106a71811410177d0) · [Fiverr](https://www.fiverr.com/vikramsomai) · [LinkedIn](https://www.linkedin.com/in/vikramsomai/) · [Portfolio](https://vikramsomai.github.io)
 
 ---
 
